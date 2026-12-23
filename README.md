@@ -9,6 +9,9 @@ The Smart Water Monitoring and Management System uses an HC-SR04 ultrasonic sens
 An Arduino Uno processes the readings, calculates the water level percentage, and determines whether the water condition is LOW, NORMAL or HIGH.
 
 Based on the detected condition, the system updates an LCD, controls LED and buzzer alerts, simulates pump operation, and positions an SG90 servo motor to demonstrate automatic inlet-valve control.
+## System Block Diagram
+
+![Smart Water Monitoring System Block Diagram](docs/system_block_diagram.png)
 
 ## 2. Project Features
 
