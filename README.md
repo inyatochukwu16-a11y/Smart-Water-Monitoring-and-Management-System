@@ -99,17 +99,19 @@ Smart-Water-Monitoring-and-Management-System/
 │
 ├── docs/
 │   ├── hardware_connections.md
-│   └── system_architecture.md
+│   ├── system_architecture.md
+│   ├── system_block_diagram.png
+│   └── system_circuit_connection_diagram.png
+│
+├── media/
+│   └── Smart_Water_Monitoring_Demo.mp4
 │
 ├── src/
 │   └── Smart_Water_Monitoring/
 │       └── Smart_Water_Monitoring.ino
 │
-├── test_results/
-│   └── system_testing.md
-│
-└── data/
-```
+└── test_results/
+    └── system_testing.md
 
 ## 8. Testing and Results
 
@@ -147,4 +149,8 @@ See [System Testing Report](test_results/system_testing.md).
 - Water consumption analysis and prediction.
 - Integration with a suitable low-voltage pump-control system.
 
-## 11. Engineering Sign
+## 11. Engineering Notes
+
+Designed, assembled, programmed, and tested as an Arduino-based embedded systems prototype.
+
+The project demonstrates ultrasonic sensing, embedded control logic, actuator interfacing, fault handling, and hardware-software integration.
