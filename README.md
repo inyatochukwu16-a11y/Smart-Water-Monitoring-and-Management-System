@@ -17,6 +17,12 @@ Based on the detected condition, the system updates an LCD, controls LED and buz
 
 ![Smart Water Monitoring System Circuit Diagram](docs/system_circuit_connection_diagram.png)
 
+## Project Demonstration
+
+Watch the working prototype demonstration:
+
+[Smart Water Monitoring System — Demo Video](media/Smart_Water_Monitoring_Demo.mp4)
+
 ## 2. Project Features
 
 - Ultrasonic water-level measurement.
